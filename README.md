@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/Rang-Srivastava/leetcode/tree/master/0904-fruit-into-baskets) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Rang-Srivastava/leetcode/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0986-interval-list-intersections](https://github.com/Rang-Srivastava/leetcode/tree/master/0986-interval-list-intersections) |
+| [1431-kids-with-the-greatest-number-of-candies](https://github.com/Rang-Srivastava/leetcode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1480-running-sum-of-1d-array](https://github.com/Rang-Srivastava/leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/Rang-Srivastava/leetcode/tree/master/1672-richest-customer-wealth) |
 ## Prefix Sum
